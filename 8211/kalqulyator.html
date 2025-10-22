@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background: #f4f4f4;
+        }
+        .calculator {
+            display: inline-block;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+        input {
+            width: 200px;
+            height: 40px;
+            font-size: 20px;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        button {
+            width: 45px;
+            height: 45px;
+            font-size: 18px;
+            margin:3px ;
+            cursor: pointer;
+        }
+        .equal {
+            background: #2ecc71;
+            color: white;
+        }
+        .clear {
+            background: #e74c3c;
+            color:white;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <input type="text" id="result" readonly>
+
+        <br>
+
+        <button onclick="appendValue('1')">1</button>
+
+        <button onclick="appendValue('2')">2</button>
+
+        <button onclick="appendValue('3')">3</button>
+
+        <button onclick="appendValue('+')">+</button>
+
+        <br>
+
+        <button onclick="appendValue('4')">4</button>
+
+        <button onclick="appendValue('5')">5</button>
+
+        <button onclick="appendValue('6')">6</button>
+
+        <button onclick="appendValue('-')">-</button>
+
+        <br>
+
+        <button onclick="appendValue('7')">7</button>
+
+        <button onclick="appendValue('8')">8</button>
+
+        <button onclick="appendValue('9')">9</button>
+
+        <button onclick="appendValue('*')">*</button>
+
+        <br>
+
+        <button onclick="appendValue('0')">0</button>
+
+        <button onclick="clearResult()" class="clear">C</button>
+
+        <button onclick="calculateResult()" class="equal">=</button>
+
+        <button onclick="appendValue('/')">/</button>
+    </div>
+
+    <script>
+        function appendValue(value) {
+            document.getElementById("result").value += value;
+        }
+        function clearResult() {
+            document.getElementById("result").value = "";
+        }
+        function calculateResult() {
+            let q1 = document.getElementById("result").value;
+            let w1 = eval(q1);
+            document.getElementById("result").value = result;
+        }
+    </script>
+</body>
+</html>

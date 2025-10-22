@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <title>Typing Effect Logo</title>
+  <style>
+    body {
+      display: flex; 
+      justify-content: center; 
+      align-items: center;
+      height: 100vh; 
+      margin: 0;
+      font-family: monospace, monospace;
+      background: linear-gradient(90deg, #ff0080, #7928ca, #ff0080);
+      
+    }
+
+    .typing {
+      font-size: 48px;
+      font-weight: bold;
+      color: #fff; 
+      border-right: 3px solid #fff; 
+      white-space: nowrap;
+      overflow: hidden;
+      width: 0;
+      animation:
+        typing 3.5s steps(9, end) forwards,
+        blink-caret 0.75s step-end infinite;
+      text-shadow: 0 0 5px rgba(255,255,255,0.7);
+    }
+
+    @keyframes typing {
+      to { width: 9ch; }
+    }
+
+    @keyframes blink-caret {
+      50% { border-color: transparent; }
+    }
+  </style>
+</head>
+<body>
+    <div class="typing">GirlCodex</div>
+
+</body>
+</html>
